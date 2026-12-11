@@ -1,0 +1,9 @@
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+  
+logo: /assets/img/logo.png
+
+title: "Phylogenomics and Comparative Genomics"
+subtitle: "Degree in Bioinformatics"
+description: "Lessons at UPC"
